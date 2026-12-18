@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.argusveil_config.json
+.argusveil_cache.json
+.argusveil_history.json
+argusveil-*.html
+argusveil-*.json
+*-thumbnail.jpg
+.env

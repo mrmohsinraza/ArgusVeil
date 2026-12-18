@@ -1,0 +1,2 @@
+# ArgusVeil needs no third-party packages.
+# Pure Python 3.8+ standard library only - nothing to install.
